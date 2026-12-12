@@ -115,6 +115,7 @@
 - **[Wallpaper Engine](https://www.wallpaperengine.io/)** — interactive/animated wallpapers with 1M+ Steam Workshop entries; the pinnacle of Steam desktop culture (see [gotchas](#-fuzzy-cases--gotchas) for the KDE hack). 🍷
 - **[DisplayFusion](https://www.displayfusion.com/)** — multi-monitor mastery: taskbars per screen, window profiles, custom triggers, wallpaper sets. 🚫
 - **[Stardock](https://www.stardock.com/)** (Start11, WindowBlinds, Fences, Groupy, [DeskScapes](https://www.stardock.com/products/deskscapes/)) — a company that has lived for 30 years off the gap between "Windows stock" and "Windows as you want it." 🚫
+- **[Klakk](https://tryklakk.com/en/windows/)** — adds mechanical key sounds as you type on a laptop keyboard. Three-day trial, then a one-time purchase. 🍎
 - **[AutoDarkMode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode)** — the community's answer to "why won't Windows just switch themes at sunset?" — so polished it went mainstream. 🚫
 - **The `.scr` screensaver format** — a Windows-only artifact: a whole format, marketplace and nostalgia scene (living pipes!) that Linux never had. 🚫
 
